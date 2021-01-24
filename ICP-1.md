@@ -1,3 +1,9 @@
+## Q. What was the task?
+We have to do any 3 data analysis tasks on the given data file
+
+## Q. What I have learned ?
+I have learned about pandas library, words preprocessing like removing punctuation, removing stopwords, etc. Also I have learned about word cloud
+
 # 3 Data Analysis Tasks
 
 ## Mount Google Drive and read data using python pandas library
