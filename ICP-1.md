@@ -24,7 +24,7 @@ I have printed the original text after that I have used regular expression opera
 
 ## Task 3: Plotting Word cloud 
 
-I have used wordcloud library to create word cloud from text and by using matplotlib to plot the wordcloud.
+I have used wordcloud library to create word cloud from text and used matplotlib to plot the wordcloud.
 
 ![](https://github.com/dhairyachandra/KDM_Spring_2021/blob/main/ICP_1/Documentation/Screen%20Shot%202021-01-21%20at%207.50.12%20PM.png)
 
