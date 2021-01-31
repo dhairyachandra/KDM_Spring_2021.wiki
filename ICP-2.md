@@ -34,3 +34,22 @@ I have used given input text
 * I have printed word and entity type : `(X, X.ent_type_)`
 
 ![](https://github.com/dhairyachandra/KDM_Spring_2021/blob/main/ICP_2/Documentation/Screen%20Shot%202021-01-31%20at%204.12.05%20PM.png)
+
+### Task 3: Lemmatization
+
+* I have used TextBlob for text processing
+* lemmatize function is used to lemmatize words and used for loop to print lemmatized text
+
+![](https://github.com/dhairyachandra/KDM_Spring_2021/blob/main/ICP_2/Documentation/Screen%20Shot%202021-01-31%20at%204.12.29%20PM.png)
+
+### Task 4: Co-Reference Resolution
+
+* I have used neuralcoref library to get co-reference
+* In output I have printed Name and co-reference of input text.
+* Then I have printed pronouns and their references
+
+![](https://github.com/dhairyachandra/KDM_Spring_2021/blob/main/ICP_2/Documentation/Screen%20Shot%202021-01-31%20at%204.12.41%20PM.png)
+![](https://github.com/dhairyachandra/KDM_Spring_2021/blob/main/ICP_2/Documentation/Screen%20Shot%202021-01-31%20at%204.12.53%20PM.png)
+* I have also used direct function `coref_clusters` to print coreference
+![](https://github.com/dhairyachandra/KDM_Spring_2021/blob/main/ICP_2/Documentation/Screen%20Shot%202021-01-31%20at%204.13.00%20PM.png)
+ 
