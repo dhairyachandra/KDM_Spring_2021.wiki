@@ -50,6 +50,8 @@ I have used given input text
 
 ![](https://github.com/dhairyachandra/KDM_Spring_2021/blob/main/ICP_2/Documentation/Screen%20Shot%202021-01-31%20at%204.12.41%20PM.png)
 ![](https://github.com/dhairyachandra/KDM_Spring_2021/blob/main/ICP_2/Documentation/Screen%20Shot%202021-01-31%20at%204.12.53%20PM.png)
+
 * I have also used direct function `coref_clusters` to print coreference
+
 ![](https://github.com/dhairyachandra/KDM_Spring_2021/blob/main/ICP_2/Documentation/Screen%20Shot%202021-01-31%20at%204.13.00%20PM.png)
  
