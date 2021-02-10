@@ -75,4 +75,4 @@ I have used Wordnet as wn to perform lexical relations tasks:
 
 ![](https://github.com/dhairyachandra/KDM_Spring_2021/blob/main/ICP_3/Screenshots/Screen%20Shot%202021-02-05%20at%2011.51.27%20AM.png)
 
-### Video Link: https://youtu.be/DYWaIWcWaa
+### Video Link: https://youtu.be/DYWaIWcWaaA
