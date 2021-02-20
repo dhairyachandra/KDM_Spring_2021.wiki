@@ -14,7 +14,7 @@ I have learned about TFIDF and spark programming.
 
 ## What the challenge you have faced?
 
-I faced some error while doing triplet extraction using python libraries. In this task I have to create some custom codes to plot nodes of triplets. 
+I faced some error while calculating TFIDF value of n-grams. 
 
 # Documentation
 
