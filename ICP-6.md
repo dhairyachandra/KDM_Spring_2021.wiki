@@ -23,12 +23,12 @@ I have faced challenges in finding different parameters of LDA model.
 
 ![](https://github.com/dhairyachandra/KDM_Spring_2021/blob/main/ICP_6/Screenshots/Screen%20Shot%202021-03-01%20at%205.20.33%20PM.png)
 
-## Changing Hyperparameters
+## Changed Hyperparameters
 
-* num_topics - The number of requested latent topics to be extracted from the training corpus.
-* Iterations - Maximum number of iterations through the corpus when inferring the topic distribution of a corpus
-* Passes - Number of passes through the corpus during training.
-* eta - scalar for a symmetric prior over topic/word probability
+* **num_topics** - The number of requested latent topics to be extracted from the training corpus.
+* **Iterations** - Maximum number of iterations through the corpus when inferring the topic distribution of a corpus
+* **Passes** - Number of passes through the corpus during training.
+* **eta** - scalar for a symmetric prior over topic/word probability
 
 ## Observations
 
@@ -63,3 +63,49 @@ I have changed 3 hyper parameters to modify the output. Some of the topics are o
 ![](https://github.com/dhairyachandra/KDM_Spring_2021/blob/main/ICP_6/Screenshots/Screen%20Shot%202021-03-01%20at%205.34.43%20PM.png)
 <br>
 ![](https://github.com/dhairyachandra/KDM_Spring_2021/blob/main/ICP_6/Screenshots/Screen%20Shot%202021-03-01%20at%205.20.44%20PM.png)
+
+### Case 2: Number of Topics = 6, Num of words = 4
+
+`Coherence Score: 0.375`
+
+![](https://github.com/dhairyachandra/KDM_Spring_2021/blob/main/ICP_6/Screenshots/Screen%20Shot%202021-03-01%20at%205.20.59%20PM.png)
+
+### Case 3: Number of Topics = 5, Num of words = 4
+
+`Coherence Score: 0.395`
+
+![](https://github.com/dhairyachandra/KDM_Spring_2021/blob/main/ICP_6/Screenshots/Screen%20Shot%202021-03-01%20at%205.21.13%20PM.png)
+
+### Case 4: Number of Topics = 5, Num of words = 6
+
+`Coherence Score: 0.370`
+
+![](https://github.com/dhairyachandra/KDM_Spring_2021/blob/main/ICP_6/Screenshots/Screen%20Shot%202021-03-01%20at%205.21.39%20PM.png)
+
+### Case 5: Number of Topics = 6, Num of words = 6
+
+`Coherence Score: 0.402`
+
+![](https://github.com/dhairyachandra/KDM_Spring_2021/blob/main/ICP_6/Screenshots/Screen%20Shot%202021-03-01%20at%205.23.39%20PM.png)
+
+### Case 6: Number of Topics = 7, Num of words = 6
+
+`Coherence Score: 0.399`
+
+![](https://github.com/dhairyachandra/KDM_Spring_2021/blob/main/ICP_6/Screenshots/Screen%20Shot%202021-03-01%20at%205.25.56%20PM.png)
+
+### Case 7: Number of Topics = 12, Num of words = 6
+
+`Coherence Score: 0.422`
+
+![](https://github.com/dhairyachandra/KDM_Spring_2021/blob/main/ICP_6/Screenshots/Screen%20Shot%202021-03-01%20at%205.30.41%20PM.png)
+
+### Case 8: Number of Topics = 6, Num of words = 1
+
+`Coherence Score: 0.392`
+
+![](https://github.com/dhairyachandra/KDM_Spring_2021/blob/main/ICP_6/Screenshots/Screen%20Shot%202021-03-01%20at%205.32.17%20PM.png)
+
+***
+
+### Video Link: 
