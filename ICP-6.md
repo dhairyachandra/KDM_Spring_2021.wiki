@@ -30,6 +30,8 @@ I have faced challenges in finding different parameters of LDA model.
 * **Passes** - Number of passes through the corpus during training.
 * **eta** - scalar for a symmetric prior over topic/word probability
 
+### Source Code: [Google Colab Link](https://colab.research.google.com/github/dhairyachandra/KDM_Spring_2021/blob/main/ICP_6/ICP6.ipynb)
+
 ## Observations
 
 * **Increase in Length of words**
@@ -39,6 +41,14 @@ With increase in the length of words per each topics, its observed that the over
 * **Increase in Topics** 
 
 With increase in the topics, in two combinations i.e. length of words increasing or decreasing, I could see with words increasing there is an overlap which can be the reason as state above. But when words are having less topics, then I think only the words with highest probability fall into a topic, which would have segregated with each topics and doesn't seem to have much of overlap.
+
+* **Decreased number of passes**
+
+I have reduced the number of passes from 15 to 10. I have tested for different passes value and I am getting good results with `passes=10`. This has reduced the overlap of topics.
+
+* **Reduced value of eta**
+
+eta value is set to 0.50 for better results. Changing eta value has improved the Coherence Score. 
 
 Below are the various combinations experiment to arrive at above conclusions. 
 
