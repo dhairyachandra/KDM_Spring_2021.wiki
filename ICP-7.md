@@ -36,4 +36,24 @@ For this ICP, I used the students and teachers as an example to create an ontolo
 
 > Note: for each object, I gave domains and ranges.
 
-## 
+## Report the predicates
+
+After that, I add some Data properties like shown below with its domains and ranges.
+
+![](https://github.com/dhairyachandra/KDM_Spring_2021/blob/main/ICP_7/Screenshots/Screen%20Shot%202021-03-08%20at%2010.53.01%20PM.png)
+
+## Report the triplets
+
+The next is about the individuals; I have created 3 individuals as triplets.
+
+![](https://github.com/dhairyachandra/KDM_Spring_2021/blob/main/ICP_7/Screenshots/Screen%20Shot%202021-03-08%20at%2011.00.37%20PM.png)
+
+# Ontology Visualization
+
+![](https://github.com/dhairyachandra/KDM_Spring_2021/blob/main/ICP_7/Screenshots/Screen%20Shot%202021-03-08%20at%2011.02.14%20PM.png)
+
+***
+
+### Video Link: [https://youtu.be/NUfpdT1mASM](https://youtu.be/NUfpdT1mASM)
+
+
