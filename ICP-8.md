@@ -54,4 +54,4 @@ After defining the objects and properties, and linking them via their triplet re
 
 ***
 
-## Video Link: 
+## Video Link: [https://youtu.be/szcfUfQQi-M](https://youtu.be/szcfUfQQi-M)
