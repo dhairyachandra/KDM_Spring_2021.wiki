@@ -68,4 +68,4 @@ In addition, I was comparing the training data with validation data. I found tha
 
 ***
 
-### Video Link: 
+### Video Link: [https://youtu.be/5BQBlfvn59E](https://youtu.be/5BQBlfvn59E)
