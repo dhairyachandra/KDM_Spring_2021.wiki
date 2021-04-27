@@ -36,4 +36,4 @@ Finally, Here is final output comapring predicted stock price close and actual s
 
 ***
 
-### Video Link: 
+### Video Link: [https://youtu.be/uxbhiuLxiLE](https://youtu.be/uxbhiuLxiLE)
